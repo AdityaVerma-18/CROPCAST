@@ -1,0 +1,36 @@
+district,property,coverage_id,depth,quantile,resolution,native_scale_factor,units,crs,valid_pixel_count,download_date
+Chandauli,nitrogen,nitrogen_5-15cm_Q0.5,5-15cm,Q0.5,250m,100.0,g/kg,EPSG:4326,82663,2026-09-29
+Chandauli,phh2o,phh2o_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,pH,EPSG:4326,82663,2026-09-29
+Chandauli,soc,soc_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,g/kg,EPSG:4326,82663,2026-09-29
+Chandauli,clay,clay_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,82663,2026-09-29
+Chandauli,sand,sand_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,82663,2026-09-29
+Chandauli,silt,silt_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,82663,2026-09-29
+Chandauli,cec,cec_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,cmol(c)/kg,EPSG:4326,82663,2026-09-29
+Gorakhpur,nitrogen,nitrogen_5-15cm_Q0.5,5-15cm,Q0.5,250m,100.0,g/kg,EPSG:4326,100392,2026-09-29
+Gorakhpur,phh2o,phh2o_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,pH,EPSG:4326,100392,2026-09-29
+Gorakhpur,soc,soc_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,g/kg,EPSG:4326,100392,2026-09-29
+Gorakhpur,clay,clay_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,100392,2026-09-29
+Gorakhpur,sand,sand_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,100392,2026-09-29
+Gorakhpur,silt,silt_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,100392,2026-09-29
+Gorakhpur,cec,cec_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,cmol(c)/kg,EPSG:4326,100392,2026-09-29
+Azamgarh,nitrogen,nitrogen_5-15cm_Q0.5,5-15cm,Q0.5,250m,100.0,g/kg,EPSG:4326,115375,2026-09-29
+Azamgarh,phh2o,phh2o_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,pH,EPSG:4326,115375,2026-09-29
+Azamgarh,soc,soc_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,g/kg,EPSG:4326,115375,2026-09-29
+Azamgarh,clay,clay_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,115375,2026-09-29
+Azamgarh,sand,sand_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,115375,2026-09-29
+Azamgarh,silt,silt_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,115375,2026-09-29
+Azamgarh,cec,cec_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,cmol(c)/kg,EPSG:4326,115375,2026-09-29
+Lakhimpur Kheri,nitrogen,nitrogen_5-15cm_Q0.5,5-15cm,Q0.5,250m,100.0,g/kg,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,phh2o,phh2o_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,pH,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,soc,soc_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,g/kg,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,clay,clay_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,sand,sand_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,silt,silt_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,239700,2026-09-29
+Lakhimpur Kheri,cec,cec_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,cmol(c)/kg,EPSG:4326,239700,2026-09-29
+Pilibhit,nitrogen,nitrogen_5-15cm_Q0.5,5-15cm,Q0.5,250m,100.0,g/kg,EPSG:4326,120780,2026-09-29
+Pilibhit,phh2o,phh2o_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,pH,EPSG:4326,120780,2026-09-29
+Pilibhit,soc,soc_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,g/kg,EPSG:4326,120780,2026-09-29
+Pilibhit,clay,clay_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,120780,2026-09-29
+Pilibhit,sand,sand_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,120780,2026-09-29
+Pilibhit,silt,silt_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,%,EPSG:4326,120780,2026-09-29
+Pilibhit,cec,cec_5-15cm_Q0.5,5-15cm,Q0.5,250m,10.0,cmol(c)/kg,EPSG:4326,120780,2026-09-29

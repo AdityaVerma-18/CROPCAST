@@ -1,0 +1,44 @@
+# ==============================================================================
+# Large Raw & Intermediate Geospatial / Satellite Datasets (~24+ GB)
+# ==============================================================================
+data/raw_satellite/
+data/processed_satellite/
+soil_data_extraction/soil_data/raw/
+soil_data_extraction/soil_data/clipped/
+*.jp2
+*.tif
+*.tiff
+
+# ==============================================================================
+# Frontend (Node / Vite)
+# ==============================================================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================================================================
+# Backend / Python / Jupyter
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ==============================================================================
+# Environment, Logs & OS / Editor Files
+# ==============================================================================
+.env
+.env.*
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
