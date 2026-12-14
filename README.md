@@ -171,6 +171,8 @@ cropcast/
 │       ├── models/                           # Trained GB, Ridge & Random Forest models
 │       └── features/                         # Serialized feature schemas
 │
+├── screenshots/                              # Dashboard & scroll-narrative screenshots
+│
 ├── .gitignore
 └── README.md
 ```
@@ -179,10 +181,29 @@ cropcast/
 
 # 📸 Screenshots
 
-> The application features a 5-stage scroll-driven visual narrative (Rocket → Satellite → Weather → Soil → Yield Intelligence Dashboard) followed by interactive prediction and multi-modal analytics panels.
+### 1. Orbital Launch Intro
+Scroll-driven opening sequence introducing the **From Space to Yield** multi-modal forecasting pipeline.
+![Orbital Launch Intro](screenshots/01_launch.jpg)
 
-* **Prediction Workspace:** District & reference-year auto-population, 19-feature inspection/override, and real-time `GradientBoostingRegressor` yield inference (`kg/ha` & `t/ha`).
-* **Analytics Dashboard:** Historical yield trajectory, yearly/monthly temperature & water balance charts, soil nutrient & pH radar profile, and Sentinel-2 spectral index trends.
+### 2. Multispectral Satellite Observatory
+Interactive Sentinel-2 orbital visualization highlighting deployed solar arrays and nadir VNIR/SWIR spectral scanning.
+![Multispectral Satellite Observatory](screenshots/02_satellite.jpg)
+
+### 3. Hydro-Meteorological Weather Stage
+Atmospheric storm and rainfall simulation illustrating precipitation, humidity, and water-balance drivers of crop biomass.
+![Hydro-Meteorological Weather Stage](screenshots/03_weather.jpg)
+
+### 4. Rhizosphere Soil Dynamics
+Underground soil stratum view depicting seed germination, root expansion, nitrogen availability, and soil pH balance.
+![Rhizosphere Soil Dynamics](screenshots/04_soil.jpg)
+
+### 5. Crop Yield Prediction Platform
+Core prediction workspace with district/year auto-population, strict 19-feature inputs, `GradientBoostingRegressor` yield output (`3.32 t/ha` for Chandauli), and historical vs. predicted yield trajectory.
+![Crop Yield Prediction Platform](screenshots/05_prediction_platform.jpg)
+
+### 6. Multi-Modal Dataset Analytics
+Empirical analytics panels visualizing historical temperature, monsoon rainfall, cumulative water balance, and agro-climatic stress days (`2020–2024`).
+![Multi-Modal Dataset Analytics](screenshots/06_analytics.jpg)
 
 ---
 
